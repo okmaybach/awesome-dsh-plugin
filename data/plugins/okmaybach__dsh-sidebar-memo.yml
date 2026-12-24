@@ -5,4 +5,4 @@ description:
   en: Sidebar memo for DeepSeek Harness with deadline-sorted to-dos, an idea inbox, a sidebar footer that keeps the nearest deadline visible, and PNG share cards rendered locally.
   zh: DeepSeek Harness 侧栏备忘录，提供按截止时间自动排序的待办、创新点记录、常驻侧栏的最近截止时间和本地生成的 PNG 分享卡片。
 icon: https://raw.githubusercontent.com/okmaybach/dsh-sidebar-memo/main/assets/icon-180.png
-tarball: https://github.com/okmaybach/dsh-sidebar-memo/releases/download/v1.2.0/dsh-sidebar-memo-1.2.0.tgz
+tarball: https://github.com/okmaybach/dsh-sidebar-memo/releases/download/v1.3.0/dsh-sidebar-memo-1.3.0.tgz
